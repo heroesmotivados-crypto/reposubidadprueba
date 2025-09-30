@@ -1,0 +1,7 @@
+C:\Users\User\Desktop\Repoejerciciocsharp\Ejercicioparasubiragithub\Ejercicioparasubiragithub\bin\Debug\Ejercicioparasubiragithub.exe.config
+C:\Users\User\Desktop\Repoejerciciocsharp\Ejercicioparasubiragithub\Ejercicioparasubiragithub\bin\Debug\Ejercicioparasubiragithub.exe
+C:\Users\User\Desktop\Repoejerciciocsharp\Ejercicioparasubiragithub\Ejercicioparasubiragithub\bin\Debug\Ejercicioparasubiragithub.pdb
+C:\Users\User\Desktop\Repoejerciciocsharp\Ejercicioparasubiragithub\Ejercicioparasubiragithub\obj\Debug\Ejercicioparasubiragithub.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Repoejerciciocsharp\Ejercicioparasubiragithub\Ejercicioparasubiragithub\obj\Debug\Ejercicioparasubiragithub.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Repoejerciciocsharp\Ejercicioparasubiragithub\Ejercicioparasubiragithub\obj\Debug\Ejercicioparasubiragithub.exe
+C:\Users\User\Desktop\Repoejerciciocsharp\Ejercicioparasubiragithub\Ejercicioparasubiragithub\obj\Debug\Ejercicioparasubiragithub.pdb
